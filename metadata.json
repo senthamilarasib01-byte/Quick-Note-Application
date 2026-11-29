@@ -1,0 +1,6 @@
+{
+  "name": "QuickNote",
+  "description": "Smart Note Management System with persistent SQLite storage, category organization, favorites, soft-delete recovery, and refined animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
